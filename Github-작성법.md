@@ -107,6 +107,7 @@ assignees에 나를 추가
 
 # Rebase
 git rebase [rebase 기준 branch] [rebase 할 branch]
+
 git rebase [rebase 기준 branch] 만 입력하면 rebase 기준 branch를 기준으로 현재 branch의 내용들을 rebase 함.
 
 
