@@ -121,4 +121,4 @@ dev : local에 있는 dev
 
 origin/HEAD : 원격 저장소의 HEAD
 
-![Screenshot 2024-03-03 at 12.50.57 AM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7bab67f3-66f3-4be2-bd85-761e233233c9/5ac26b1b-2332-453e-bc9d-c13cee4a182d/Screenshot_2024-03-03_at_12.50.57_AM.png)
+![Screenshot 2024-03-03 at 9 47 13 PM](https://github.com/sjk521/ML_code/assets/31619869/638e3e11-1ba8-4aa1-93d9-00e88087dd80)
